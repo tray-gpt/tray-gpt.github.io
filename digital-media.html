@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Media | Alejandro Flores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">Alejandro Flores</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="digital-media.html" class="active">Digital Media</a></li>
+        <li><a href="drawing.html">Drawing I</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Coursework</p>
+      <h1 class="display-title">Digital Media</h1>
+      <p class="subtitle">Collage, 3D, Motion &amp; Vector Works</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery" aria-label="Digital Media Projects">
+
+      <!-- 1. Collage -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/Collage.jpg"
+        data-label="Collage — 60 / 100"
+      >
+        <div class="media-preview">
+          <img src="images/Collage.jpg" alt="Collage" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">01</span>
+            <span class="grade-pill">60 / 100</span>
+          </div>
+          <h2>Collage</h2>
+          <p>Criminal Waymo; Sky on a wall; Gymnasium. (Also logged as 12 / 20.)</p>
+        </div>
+      </article>
+
+      <!-- 2. Hammer -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/hammer.png"
+        data-label="Hammer — 100 / 100"
+      >
+        <div class="media-preview">
+          <img src="images/hammer.png" alt="Hammer" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">02</span>
+            <span class="grade-pill">100 / 100</span>
+          </div>
+          <h2>Hammer</h2>
+          <p>Video-game style Warhammer with Opal.</p>
+        </div>
+      </article>
+
+      <!-- 3. Matrix -->
+      <article
+        class="project-card"
+        data-type="pair"
+        data-image="images/Matrix.png"
+        data-video="media/MovingRain.mp4"
+      >
+        <div class="media-preview">
+          <img src="media/matrix.gif" alt="Matrix animated preview" class="gallery-image">
+          <span class="media-badge">Animated</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">03</span>
+            <span class="grade-pill">100 / 100</span>
+          </div>
+          <h2>Matrix</h2>
+          <p>Tap to view both the still frame and the animated Moving Rain sequence.</p>
+        </div>
+      </article>
+
+      <!-- 4. Vector Logo -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/VectorLogo.png"
+        data-label="Vector Logo — 100 / 100"
+      >
+        <div class="media-preview">
+          <img src="images/VectorLogo.png" alt="Vector Logo" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">04</span>
+            <span class="grade-pill">100 / 100</span>
+          </div>
+          <h2>Vector Logo</h2>
+          <p>My Initials. (Also logged as 50 / 50 on companion entry.)</p>
+        </div>
+      </article>
+
+      <!-- 5. This Is Bob -->
+      <article
+        class="project-card"
+        data-type="video"
+        data-video="media/ThisIsBob.mp4"
+        data-label="This Is Bob — 100 / 100"
+      >
+        <div class="media-preview">
+          <img src="media/thumbnail.gif" alt="This Is Bob preview" class="gallery-image">
+          <span class="media-badge">Video</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">05</span>
+            <span class="grade-pill">100 / 100</span>
+          </div>
+          <h2>This Is Bob</h2>
+          <p>My video presentation.</p>
+        </div>
+      </article>
+
+      <!-- 6. Drawing I Button Card -->
+      <a class="project-card project-card-link" href="drawing.html">
+        <div class="media-preview">
+          <img src="images/selfportrait.jpg" alt="Drawing I self portrait preview" class="gallery-image">
+          <span class="media-badge">7 Projects &rarr;</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">06</span>
+            <span class="grade-pill">Overall Grade: A</span>
+          </div>
+          <h2>Introduction to Drawing</h2>
+          <p>Open the Drawing I gallery to view all sketches, pairings, and final projects.</p>
+        </div>
+      </a>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alejandro Flores</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close enlarged view">&times;</button>
+    <div id="lightbox-stage" class="lightbox-stage"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

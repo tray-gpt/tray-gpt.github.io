@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drawing I | Alejandro Flores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">Alejandro Flores</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="digital-media.html">Digital Media</a></li>
+        <li><a href="drawing.html" class="active">Drawing I</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Coursework</p>
+      <h1 class="display-title">Drawing I</h1>
+      <p class="subtitle">Introduction to Drawing</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="gallery" aria-label="Drawing I Projects">
+
+      <!-- 1. Contour -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/contour.webp"
+        data-label="Contour — 9 / 10"
+      >
+        <div class="media-preview">
+          <img src="images/contour.webp" alt="Contour drawing" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">01</span>
+            <span class="grade-pill">9 / 10</span>
+          </div>
+          <h2>Contour</h2>
+          <p>Observational contour line drawing study.</p>
+        </div>
+      </article>
+
+      <!-- 2. Cross Contour & Crosshatching -->
+      <article
+        class="project-card"
+        data-type="group"
+        data-images="images/crosscontour.jpg|images/crosshatching.jpg"
+        data-labels="Cross Contour (10 / 10)|Crosshatching (10 / 10)"
+      >
+        <div class="media-preview split-2">
+          <img src="images/crosscontour.jpg" alt="Cross contour drawing" class="gallery-image">
+          <img src="images/crosshatching.jpg" alt="Crosshatching drawing" class="gallery-image">
+          <span class="media-badge">2 Works</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">02</span>
+            <span class="grade-pill">10 / 10 &amp; 10 / 10</span>
+          </div>
+          <h2>Cross Contour &amp; Crosshatching</h2>
+          <p>Paired studies exploring form and value through cross contour and crosshatching.</p>
+        </div>
+      </article>
+
+      <!-- 3. Negative Space -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/negativespace.jpg"
+        data-label="Negative Space — 9 / 10"
+      >
+        <div class="media-preview">
+          <img src="images/negativespace.jpg" alt="Negative space drawing" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">03</span>
+            <span class="grade-pill">9 / 10</span>
+          </div>
+          <h2>Negative Space</h2>
+          <p>Composition focusing on the spaces around and between objects.</p>
+        </div>
+      </article>
+
+      <!-- 4. Origami -->
+      <article
+        class="project-card"
+        data-type="image"
+        data-image="images/origamistilllife.jpg"
+        data-label="Origami Still Life — 9.5 / 10"
+      >
+        <div class="media-preview">
+          <img src="images/origamistilllife.jpg" alt="Origami still life drawing" class="gallery-image">
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">04</span>
+            <span class="grade-pill">9.5 / 10</span>
+          </div>
+          <h2>Origami</h2>
+          <p>Folded paper still life focusing on sharp planes, folds, and cast shadows.</p>
+        </div>
+      </article>
+
+      <!-- 5. Two-Point Perspective + Improvement on Past Assignment (Final) -->
+      <article
+        class="project-card"
+        data-type="group"
+        data-images="images/twopointperspective.jpg|images/improvementonpastassignment.jpg"
+        data-labels="Two-Point Perspective (18 / 20)|Improvement on Past Assignment (Final)"
+      >
+        <div class="media-preview split-2">
+          <img src="images/twopointperspective.jpg" alt="Two-point perspective original" class="gallery-image">
+          <img src="images/improvementonpastassignment.jpg" alt="Two-point perspective final improvement" class="gallery-image">
+          <span class="media-badge">2 Works &bull; Final</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">05</span>
+            <span class="grade-pill">18 / 20</span>
+          </div>
+          <h2>Two-Point Perspective</h2>
+          <p>Original perspective assignment paired with the revised improvement created for my final.</p>
+        </div>
+      </article>
+
+      <!-- 6. Still Life (Final Project) -->
+      <article
+        class="project-card"
+        data-type="group"
+        data-images="images/realstilllife.jpg|images/stilllife.jpg"
+        data-labels="Reference Photo|Still Life Drawing (Photo Check: 5 / 5)"
+      >
+        <div class="media-preview split-2">
+          <img src="images/realstilllife.jpg" alt="Still life reference photo" class="gallery-image">
+          <img src="images/stilllife.jpg" alt="Still life final drawing" class="gallery-image">
+          <span class="media-badge">Final Project</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">06</span>
+            <span class="grade-pill">5 / 5 photo check</span>
+          </div>
+          <h2>Still Life <span class="title-tag">Final Project</span></h2>
+          <p>The reference photograph alongside my finished still life drawing.</p>
+        </div>
+      </article>
+
+      <!-- 7. Self Portrait (Final Project — 2 columns) -->
+      <article
+        class="project-card project-card-span-2"
+        data-type="group"
+        data-images="images/escher.webp|images/eye.jpg|images/me.jpg|images/selfportrait.jpg"
+        data-labels='Inspiration: M.C. Escher "Self Portrait II"|Eye Reference|Me (Collaged Inside Eye)|Self Portrait Drawing (Final Project — 193 / 200)'
+      >
+        <div class="media-preview split-2">
+          <img src="images/escher.webp" alt="M.C. Escher Self Portrait II inspiration" class="gallery-image">
+          <img src="images/selfportrait.jpg" alt="Final self portrait drawing" class="gallery-image">
+          <span class="media-badge">4 Works &bull; Final</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">07</span>
+            <span class="grade-pill">193 / 200</span>
+          </div>
+          <h2>Self Portrait <span class="title-tag">Final Project</span></h2>
+          <p>
+            Inspired by Escher&rsquo;s <em>&ldquo;Self Portrait II&rdquo;</em>; click to inspect all four process &amp; eye images.
+          </p>
+        </div>
+      </article>
+
+      <!-- 8. Digital Media Button Card (3rd column in same row) -->
+      <a class="project-card project-card-link" href="digital-media.html">
+        <div class="media-preview">
+          <img src="media/thumbnail.gif" alt="Digital Media preview" class="gallery-image">
+          <span class="media-badge">5 Projects &rarr;</span>
+        </div>
+        <div class="project-info">
+          <div class="card-meta">
+            <span class="project-step">08</span>
+            <span class="grade-pill">Overall Grade: A</span>
+          </div>
+          <h2>Digital Media</h2>
+          <p>Switch back to the Digital Media gallery to view collage, 3D, motion, and logo work.</p>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alejandro Flores</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close enlarged view">&times;</button>
+    <div id="lightbox-stage" class="lightbox-stage"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
